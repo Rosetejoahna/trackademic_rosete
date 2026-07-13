@@ -1,0 +1,14 @@
+✅ Database connected successfully!
+   Host: localhost
+   Database: trackademic_db
+
+🚀 Trackademic API Server is running!
+   Local:   http://localhost:3000
+   Network: http://192.168.50.110:3000
+   Health:  http://192.168.50.110:3000/api/health
+   Environment: development
+
+2026-07-13T01:25:52.201Z | POST /api/auth/register
+2026-07-13T01:26:01.169Z | POST /api/auth/login
+2026-07-13T01:28:44.097Z | GET /api/health
+2026-07-13T01:29:09.007Z | POST /api/auth/register
